@@ -13,7 +13,7 @@ The extension explains what is wrong instead of failing silently. Its messages a
 | `[SenseNova] could not hook the previews: ...` | Sampling works; only live previews with a decode method other than Full may look wrong. |
 | `[SenseNova] could not add the SenseNova scheduler: ...` | The model still works; the preset uses **Simple**, the same shifted curve on Forge's grid. |
 | `[SenseNova] could not add its settings: ...` | The defaults apply: the img2img picture is a reference, automatic reference size, no CFG normalization, think mode and self-correction off. |
-| `[SenseNova] could not add the sensenova UI preset: ...` | Set Euler, SenseNova, 50 steps, CFG 4 by hand. |
+| `[SenseNova] could not add the SenseNova-U1.6 UI preset: ...` (`the sensenova UI preset` on an older Forge Neo) | Set Euler, SenseNova, 50 steps, CFG 4 by hand. |
 
 ## Loading a checkpoint
 

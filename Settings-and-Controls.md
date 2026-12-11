@@ -2,9 +2,9 @@
 
 SenseNova uses Forge Neo's ordinary controls - txt2img, img2img, the sampler and schedule, Steps, CFG, Width and Height, Seed, LoRAs - plus a page of its own under **Settings**. There is no extra panel or tab.
 
-## The sensenova preset
+## The SenseNova-U1.6 preset
 
-Pick **sensenova** among the UI presets at the top of Forge Neo. It sets upstream's sampling (`examples/t2i` and `examples/editing` of SenseNova-U1):
+Pick **SenseNova-U1.6** (**sensenova** on an older Forge Neo) among the UI presets at the top of Forge Neo. It sets upstream's sampling (`examples/t2i` and `examples/editing` of SenseNova-U1):
 
 | Control | Value |
 | --- | --- |

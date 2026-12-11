@@ -11,7 +11,7 @@ SenseNova-U1.6 edits pictures from an instruction: give it one or more pictures 
 2. Set **Width** and **Height** to 2048 (or another size of about 4 MP with the picture's aspect ratio).
 3. Set **Denoising strength** to **1**, as upstream's editing does.
 4. Write the change as the prompt: *"Make the mug glossy red and add a thin wisp of steam rising from it, keep everything else"*.
-5. Keep the sensenova preset: Euler, SenseNova, 50 steps, CFG 4, Shift 3 - upstream's editing defaults.
+5. Keep the SenseNova-U1.6 preset (sensenova on an older Forge Neo): Euler, SenseNova, 50 steps, CFG 4, Shift 3 - upstream's editing defaults.
 6. Generate. The image info shows `SenseNova references: 1`.
 
 **More pictures:** open **ImageStitch Integrated** and add them. The img2img picture is **Image-1**, the ImageStitch pictures **Image-2**, **Image-3**, ... - with more than one picture the extension writes these labels before each one in the prompt, so name them the same way: *"Put the mug from Image-2 in the hands of the fisherman in Image-1"*.

@@ -29,7 +29,7 @@ Details: [Models](https://github.com/eduardoabreu81/sensenova-forge-neo/wiki/Mod
 
 | Option | Quality | Speed | Notes |
 | --- | --- | --- | --- |
-| sensenova preset: Euler, SenseNova, 50 steps, CFG 4, Shift 3 | 🟦🟦🟦🟦🟦 | 🟧🟧 | Upstream's settings; small secondary text on a busy poster can come out scrambled |
+| SenseNova-U1.6 preset: Euler, SenseNova, 50 steps, CFG 4, Shift 3 | 🟦🟦🟦🟦🟦 | 🟧🟧 | Upstream's settings; small secondary text on a busy poster can come out scrambled |
 | 8-step LoRA (Comfy-Org), CFG 1 | 🟩🟩🟩🟩 | 🟩🟩🟩🟩 | Clean poster and correct hands; follows the prompt a little less; 21 s for 1536×2048 |
 | 4-step LoRA (SenseNova), CFG 1 | 🟨🟨🟨 | 🟦🟦🟦🟦🟦 | Clean poster in 11 s at 2048×2048; some fingers merge |
 
@@ -72,7 +72,7 @@ Details: [Self-Correction and Think Mode](https://github.com/eduardoabreu81/sens
 
 ## The short version
 
-- **A 48 GB card:** the int8 ConvRot checkpoint, the sensenova preset, 2048×2048 for finals and edits, 1024×1024 for quick text-to-image.
+- **A 48 GB card:** the int8 ConvRot checkpoint, the SenseNova-U1.6 preset (sensenova on an older Forge Neo), 2048×2048 for finals and edits, 1024×1024 for quick text-to-image.
 - **Least disk and GPU memory:** GGUF Q4_0 - 12.3 GB on disk, 12-19 GiB peak, about 40% slower than int8. Smaller cards have not been tested.
 - **Drafts:** the 8-step LoRA at CFG 1; the 4-step one when speed matters more than hands.
 - **Edits:** output at 2048×2048 (about 4 MP). Leave CFG at 4.

@@ -29,7 +29,7 @@ That is all: the checkpoint holds both towers of the model and SenseNova draws i
 
 ## Your first picture
 
-1. Pick the **sensenova** UI preset at the top. It sets **Euler**, the **SenseNova** schedule, **50 steps**, **CFG 4** and **Shift 3**, upstream's settings.
+1. Pick the **SenseNova-U1.6** UI preset (**sensenova** on an older Forge Neo) at the top. It sets **Euler**, the **SenseNova** schedule, **50 steps**, **CFG 4** and **Shift 3**, upstream's settings.
 2. Pick the checkpoint.
 3. Set **Width** and **Height** to 1024 for a quick first test (about 26 s on an A40 once the model is loaded), or 2048 for upstream's size (80-90 s).
 4. Write a prompt, for example:
@@ -51,4 +51,4 @@ The first generation also loads the checkpoint, so it takes longer. With seed 42
 
 ## Uninstalling
 
-First switch the UI preset away from **sensenova**, since the preset is added by the extension. Then delete the `sensenova-forge-neo` folder from `extensions` (or disable it in **Extensions**) and restart. Forge Neo is exactly as it was.
+First switch the UI preset away from **SenseNova-U1.6** (**sensenova** on an older Forge Neo), since the preset is added by the extension. Then delete the `sensenova-forge-neo` folder from `extensions` (or disable it in **Extensions**) and restart. Forge Neo is exactly as it was.

@@ -32,6 +32,7 @@ Generate and edit pictures with [SenseNova-U1.6](https://huggingface.co/sensenov
 | Editing a picture | [Editing and References](https://github.com/eduardoabreu81/sensenova-forge-neo/wiki/Editing-and-References) - use 2048×2048 |
 | See what it can do | [Examples](https://github.com/eduardoabreu81/sensenova-forge-neo/wiki/Examples), what went wrong in [Bloopers](https://github.com/eduardoabreu81/sensenova-forge-neo/wiki/Bloopers), and every test picture in [All Generations](https://github.com/eduardoabreu81/sensenova-forge-neo/wiki/All-Generations) |
 | Something went wrong | [Troubleshooting](https://github.com/eduardoabreu81/sensenova-forge-neo/wiki/Troubleshooting) |
+| What changed in each version | [Changelog](https://github.com/eduardoabreu81/sensenova-forge-neo/wiki/Changelog) |
 
 ## What to expect
 

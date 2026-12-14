@@ -25,7 +25,6 @@
 - [Performance and Memory](https://github.com/eduardoabreu81/sensenova-forge-neo/wiki/Performance-and-Memory)
 - [Troubleshooting](https://github.com/eduardoabreu81/sensenova-forge-neo/wiki/Troubleshooting)
 - [Technical Details](https://github.com/eduardoabreu81/sensenova-forge-neo/wiki/Technical-Details)
-- [Roadmap](https://github.com/eduardoabreu81/sensenova-forge-neo/wiki/Roadmap)
 - [Changelog](https://github.com/eduardoabreu81/sensenova-forge-neo/wiki/Changelog)
 
 [Repository](https://github.com/eduardoabreu81/sensenova-forge-neo) · [Issues](https://github.com/eduardoabreu81/sensenova-forge-neo/issues)

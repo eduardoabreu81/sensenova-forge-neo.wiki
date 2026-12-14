@@ -31,7 +31,7 @@ The last picture is the generation's result. With **[SenseNova] Self-correction:
 | --- | --- |
 | [![The MIDNIGHT JAZZ poster with self-correction on](https://raw.githubusercontent.com/wiki/eduardoabreu81/sensenova-forge-neo/media/self-correction-poster.jpg)](https://raw.githubusercontent.com/wiki/eduardoabreu81/sensenova-forge-neo/media/self-correction-poster.jpg) | One run, int8 checkpoint, the *MIDNIGHT JAZZ* poster at 2048×2048, 50 steps, CFG 4, seed 42, up to 5 pictures. The model wrote one token and **ended its turn without asking for a revision**, so the result is the first picture - the same as the [int8 poster without self-correction](https://raw.githubusercontent.com/wiki/eduardoabreu81/sensenova-forge-neo/media/poster-int8.jpg) (`SenseNova self-correction images: 1`, 86 s, 19.6 GiB). |
 
-So the loop ran end to end on the GPU, but **no revision has been seen yet**: we cannot say yet how much it improves a picture. Results with more prompts will be added here.
+So the loop ran end to end on the GPU, but **no revision has been seen yet**: how much it improves a picture is still unknown.
 
 ## Think mode
 

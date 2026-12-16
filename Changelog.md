@@ -2,6 +2,12 @@
 
 See also the [releases](https://github.com/eduardoabreu81/sensenova-forge-neo/releases).
 
+## v0.3.0 - reForge, And Edits With Any Seed
+
+- **Runs on reForge** - on [reForge](https://github.com/Panchovix/stable-diffusion-webui-reForge) (Panchovix, Gradio 6) the extension adds what its own SenseNova lacks: editing with up to three reference pictures, think mode, the SenseNova schedule type, CFG normalization and upstream's steps and CFG. Self-correction works on Forge Neo only
+- **Generates again on current Forge Neo** - since its update of December 13, 2026, every SenseNova generation stopped with an error about `set_shift()`
+- **Edits no longer come out burned** - editing a picture with the seed and size that made it gave harsh contrast and black and white grain. The cause was the repeated seed, not the 1024x1024 size the README blamed. Edits with the same seed and settings as before come out different; text-to-image pictures stay the same
+
 ## v0.2.0 - Forge Neo's New Presets
 
 - **Works with Forge Neo's new UI presets** - after Forge Neo's [presets update](https://github.com/Haoming02/sd-webui-forge-classic/pull/1680) the extension stayed disabled; it now loads on the new Forge Neo and on older ones. The preset is now called **SenseNova-U1.6** and shows in Forge's **Preset Editor** (Settings > System), where you can change it

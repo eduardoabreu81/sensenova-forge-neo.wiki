@@ -1,6 +1,6 @@
 # Settings and controls
 
-SenseNova uses Forge Neo's ordinary controls - txt2img, img2img, the sampler and schedule, Steps, CFG, Width and Height, Seed, LoRAs - plus a page of its own under **Settings**. There is no extra panel or tab.
+SenseNova uses Forge Neo's ordinary controls - txt2img, img2img, the sampler and schedule, Steps, CFG, Width and Height, Seed, LoRAs - plus a page of its own under **Settings**. There is no extra panel or tab. This page describes Forge Neo; what differs on reForge is in the README's [reForge](https://github.com/eduardoabreu81/sensenova-forge-neo#-reforge) section.
 
 ## The SenseNova-U1.6 preset
 
@@ -22,13 +22,13 @@ The extension adds a **SenseNova** schedule: upstream's grid of steps - evenly s
 
 ### Starting noise
 
-As upstream does, the starting noise is stronger the larger the picture: it is scaled by the square root of (image tokens / 64), at most 16, for txt2img and img2img alike. Nothing to set.
+As upstream does, the starting noise is stronger the larger the picture: it is scaled by the square root of (image tokens / 64), at most 16, for txt2img and img2img alike. Nothing to set. The starting noise of an edit is also shuffled, so that the seed that made a picture can edit it ([why](https://github.com/eduardoabreu81/sensenova-forge-neo/wiki/Editing-and-References#why-some-edits-came-out-burned)).
 
 ## Main controls
 
 | Control | What it does with SenseNova |
 | --- | --- |
-| **Width / Height** | The output size. Sides are on a 32-pixel grid (one image token is 32×32 pixels). Upstream generates at about 4 MP (2048×2048); 1024×1024 was clean for text-to-image. **Edits need about 4 MP** ([Editing and References](https://github.com/eduardoabreu81/sensenova-forge-neo/wiki/Editing-and-References)). |
+| **Width / Height** | The output size. Sides are on a 32-pixel grid (one image token is 32×32 pixels). Upstream generates at about 4 MP (2048×2048); 1024×1024 was clean for text-to-image. Edits were clean at both. |
 | **CFG** | 4 by default. 1 turns the negative pass off - use it with the turbo LoRAs. |
 | **Negative prompt** | Empty is upstream's default: the negative pass then uses upstream's empty query. A typed negative prompt is encoded in the same chat template as the positive one, as ComfyUI does. **With reference pictures the negative text is not used** - the negative pass is the reference pictures alone, as upstream does. |
 | **Seed** | Same seed, model and settings give the same picture: on the A40 a third run of the same poster was byte for byte the first. |
@@ -38,7 +38,7 @@ As upstream does, the starting noise is stronger the larger the picture: it is s
 | **VAE / Text Encoder** | Not used. The checkpoint holds the whole model; a file left selected there is ignored with a warning in the console. |
 | **Prompt token counter** | Counts the prompt's tokens out of 8192. A longer prompt still runs, with a warning in the console. |
 
-Not tested on the GPU yet: **hires fix**, **batch size above 1** and the **live preview**. In the code, hires fix's latent upscale resizes the picture itself (pixel space), and the live preview shows the sample directly, since the samples are the picture.
+Not tested on the GPU: **hires fix**, **batch size above 1** and the **live preview**. In the code, hires fix's latent upscale resizes the picture itself (pixel space), and the live preview shows the sample directly, since the samples are the picture.
 
 ## Settings → Stable Diffusion → SenseNova
 
@@ -59,7 +59,7 @@ All options start with `[SenseNova]`. Changing any of them clears Forge's prompt
 
 After classifier-free guidance, the guided step is scaled down wherever it grew longer than the plain conditional step - by the ratio of the two, never above 1. `global` takes one ratio for the whole picture, `channel` one per 32×32-pixel token. Upstream offers it to keep CFG from overcooking contrast and detail, which shows most in edits smaller than their references.
 
-In our tests it **did not fix** the over-contrasted 1024×1024 edits, neither `global` on a one-reference edit nor `global` or `channel` on a two-reference edit; output at 2048×2048 did. It does nothing at CFG 1.
+In our tests the edits came out clean without it; it is there for experimenting. It does nothing at CFG 1.
 
 ## What the image info records
 

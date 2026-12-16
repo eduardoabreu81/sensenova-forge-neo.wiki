@@ -8,7 +8,7 @@ The extension explains what is wrong instead of failing silently. Its messages a
 | --- | --- |
 | `[SenseNova] native backend enabled (torch ...)` | All good. |
 | `[SenseNova] this Forge Neo is too old or too new for the extension, so it stays disabled (Forge Neo itself keeps working as usual):` followed by a list | Forge Neo lacks something the extension builds on, listed below the message. Nothing was changed. Update Forge Neo (`git pull` on the `neo` branch) and restart. If you are already up to date, a newer Forge Neo may have changed something: [report it](https://github.com/eduardoabreu81/sensenova-forge-neo/issues) with the list. |
-| `[SenseNova] failed to enable, Forge Neo is unchanged:` followed by an error | Forge Neo keeps working without SenseNova. [Report it](https://github.com/eduardoabreu81/sensenova-forge-neo/issues) with the full console output. |
+| `[SenseNova] failed to enable, the WebUI is unchanged:` followed by an error | The WebUI keeps working without the extension. [Report it](https://github.com/eduardoabreu81/sensenova-forge-neo/issues) with the full console output. |
 | `[SenseNova] could not hook self-correction: ...` | Everything else works; only the self-correction setting does nothing. |
 | `[SenseNova] could not hook the previews: ...` | Sampling works; only live previews with a decode method other than Full may look wrong. |
 | `[SenseNova] could not add the SenseNova scheduler: ...` | The model still works; the preset uses **Simple**, the same shifted curve on Forge's grid. |
@@ -30,7 +30,8 @@ The extension explains what is wrong instead of failing silently. Its messages a
 
 | Message or symptom | What to do |
 | --- | --- |
-| Edits look harsh: hard contrast, crunchy sharpening, saturated colors | Output at about 4 MP (2048×2048). At 1024×1024 the model does this, in ComfyUI too ([Editing and References](https://github.com/eduardoabreu81/sensenova-forge-neo/wiki/Editing-and-References)). |
+| Edits look harsh: hard contrast, crunchy sharpening, black and white grain | Update the extension: before version 0.3.0, an edit with the seed and size that had made its picture came out burned ([why](https://github.com/eduardoabreu81/sensenova-forge-neo/wiki/Editing-and-References#why-some-edits-came-out-burned)). |
+| `set_shift() takes 2 positional arguments but 4 were given` | Update the extension: version 0.3.0 works with Forge Neo's update of December 13, 2026. |
 | The edit ignores the instruction | CFG is probably 1: use 4 for edits. |
 | The edit ignores one of the pictures | Check `SenseNova references: N` in the image info; with several pictures, name them *Image-1*, *Image-2*, ... in the prompt. |
 | img2img does not start from the picture as with other models | **[SenseNova] Use the img2img picture as a reference image (editing)** is on by default; turn it off for ordinary img2img. |

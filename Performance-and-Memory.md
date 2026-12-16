@@ -75,7 +75,7 @@ The mug was the first of these three prompts and took 89 s; the next two, with t
 | New background for the poster | 1024×1024 | 1, automatic size | 73 s | 21.0 GiB |
 | Fox added to the poster | 1024×1024 | 2, automatic size | 112 s | 25.1 GiB |
 
-References go into the prompt: by default each is resized to about 4 MP (4096 image tokens of 32×32 pixels) when there are one or two, whatever the output size. Smaller references (**[SenseNova] Size of each reference image**) are faster and lighter, but at 1024×1024 output they did not make the edit any cleaner ([Editing and References](https://github.com/eduardoabreu81/sensenova-forge-neo/wiki/Editing-and-References)).
+References go into the prompt: by default each is resized to about 4 MP (4096 image tokens of 32×32 pixels) when there are one or two, whatever the output size. Smaller references (**[SenseNova] Size of each reference image**) are faster and lighter.
 
 ## Self-correction and think mode
 

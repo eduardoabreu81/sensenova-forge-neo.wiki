@@ -49,14 +49,15 @@ Details: [Performance and Memory](https://github.com/eduardoabreu81/sensenova-fo
 
 | Option | Quality | Speed | Notes |
 | --- | --- | --- | --- |
+| One reference, any seed (version 0.3.0) | 🟦🟦🟦🟦🟦 | 🟩🟩🟩🟩 | Clean at 1024×1024 and at 2048×2048, also with the seed that made the picture |
 | One reference, output 2048×2048 | 🟦🟦🟦🟦🟦 | 🟧🟧 | Clean, matches ComfyUI; 197 s |
 | Two references, output 2048×2048 | 🟦🟦🟦🟦🟦 | 🟧🟧 | Clean, correct hands holding the referenced mug; 173 s |
-| One reference, output 1024×1024 | 🟧🟧 | 🟩🟩🟩🟩 | The edit is made, but the picture comes out over-contrasted - ComfyUI too |
-| Two references, output 1024×1024 | 🟧🟧 | 🟨🟨🟨 | Right composition, over-contrasted |
+| One reference, output 1024×1024, the seed that made the picture, before 0.3.0 | 🟧🟧 | 🟩🟩🟩🟩 | The edit is made, but over-contrasted - ComfyUI too |
+| Two references, output 1024×1024, the same seed, before 0.3.0 | 🟧🟧 | 🟨🟨🟨 | Right composition, over-contrasted |
 | Poster edits at 1024×1024 (new background, a fox added) | 🟨🟨🟨 | 🟩🟩🟩🟩 | Both changes made; the poster's text is kept as it was |
-| References at 1 MP, output 1024×1024 | 🟧🟧 | 🟦🟦🟦🟦🟦 | Faster (36 s), still over-contrasted |
+| References at 1 MP, the same seed, before 0.3.0 | 🟧🟧 | 🟦🟦🟦🟦🟦 | Faster (36 s), still over-contrasted |
 | CFG 2.5 or CFG 1, output 1024×1024 | 🟥 | not rated | CFG 1 ignores the edit; at CFG 2.5 the mug came out blue |
-| CFG normalization global / channel, output 1024×1024 | 🟧🟧 | not rated | Did not fix the over-contrast |
+| CFG normalization global / channel, the same seed, before 0.3.0 | 🟧🟧 | not rated | Did not take the over-contrast away; without it the edits are clean since 0.3.0 |
 | Plain img2img (denoise 0.35) over an over-contrasted edit | 🟥 | 🟦🟦🟦🟦🟦 | Made it harsher |
 
 Details: [Editing and References](https://github.com/eduardoabreu81/sensenova-forge-neo/wiki/Editing-and-References)
@@ -75,5 +76,5 @@ Details: [Self-Correction and Think Mode](https://github.com/eduardoabreu81/sens
 - **A 48 GB card:** the int8 ConvRot checkpoint, the SenseNova-U1.6 preset (sensenova on an older Forge Neo), 2048×2048 for finals and edits, 1024×1024 for quick text-to-image.
 - **Least disk and GPU memory:** GGUF Q4_0 - 12.3 GB on disk, 12-19 GiB peak, about 40% slower than int8. Smaller cards have not been tested.
 - **Drafts:** the 8-step LoRA at CFG 1; the 4-step one when speed matters more than hands.
-- **Edits:** output at 2048×2048 (about 4 MP). Leave CFG at 4.
+- **Edits:** any size from 1024×1024 to 2048×2048, any seed. Leave CFG at 4.
 - **Closest to bf16 at half the size:** Native FP8 (converted to INT8 ConvRot at load).

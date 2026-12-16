@@ -126,7 +126,7 @@ Fashion editorial photo of a young woman posing as a model, gazing at the sparkl
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | int8 ConvRot | 2048×2048 | 50 | 4 | 1 | 197 s | 25.1 GiB |
 
-The mug turns glossy red with a wisp of steam; the window, the plant and the table are kept. ComfyUI gives the same picture at this size. At 1024×1024 the same edit comes out over-contrasted, in ComfyUI too ([Editing and References](https://github.com/eduardoabreu81/sensenova-forge-neo/wiki/Editing-and-References)).
+The mug turns glossy red with a wisp of steam; the window, the plant and the table are kept. ComfyUI gives the same picture at this size.
 
 <details>
 <summary>Prompt</summary>

@@ -1,6 +1,6 @@
 # Getting started
 
-This guide takes you from a working Forge Neo to your first SenseNova-U1.6 picture. It describes version **0.1.0**.
+This guide takes you from a working Forge Neo to your first SenseNova-U1.6 picture. On reForge, follow the README's [reForge](https://github.com/eduardoabreu81/sensenova-forge-neo#-reforge) section.
 
 ## Requirements
 
@@ -45,7 +45,7 @@ The first generation also loads the checkpoint, so it takes longer. With seed 42
 ## Next steps
 
 - Faster pictures: the [Turbo LoRAs](https://github.com/eduardoabreu81/sensenova-forge-neo/wiki/Turbo-LoRAs), 8 steps at CFG 1.
-- Change a picture: [Editing and References](https://github.com/eduardoabreu81/sensenova-forge-neo/wiki/Editing-and-References) - output at 2048×2048.
+- Change a picture: [Editing and References](https://github.com/eduardoabreu81/sensenova-forge-neo/wiki/Editing-and-References).
 - What every setting does: [Settings and Controls](https://github.com/eduardoabreu81/sensenova-forge-neo/wiki/Settings-and-Controls).
 - How to phrase prompts: [Writing Prompts](https://github.com/eduardoabreu81/sensenova-forge-neo/wiki/Writing-Prompts).
 

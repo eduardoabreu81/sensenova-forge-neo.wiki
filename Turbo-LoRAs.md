@@ -58,4 +58,4 @@ Fashion editorial photo of a young woman posing as a model, gazing at the sparkl
 
 **The 8-step LoRA is the best trade-off:** clean pictures and correct hands at about a fifth of the time. The 4-step LoRA is faster still and fine for posters and drafts, but check the hands. For the closest adherence to a detailed prompt, use 50 steps.
 
-Not tested yet: the LoRAs for editing with references, with other checkpoint formats, at other weights, or together with other LoRAs.
+For editing, the 8-step LoRA at CFG 1 changed the title and one object of a 2048×2048 poster cleanly. Not tested: the 4-step LoRA for editing, and the LoRAs with other checkpoint formats, at other weights, or together with other LoRAs.

@@ -8,7 +8,7 @@ Every picture was made inside Forge Neo on one NVIDIA A40 (48 GB) with version 0
 
 - [The clock that burned](#the-clock-that-burned)
 - [The fox that curled into a ball](#the-fox-that-curled-into-a-ball)
-- [Cooked edits at 1024×1024](#cooked-edits-at-10241024)
+- [Cooked edits](#cooked-edits)
 - [CFG 1 forgets the edit](#cfg-1-forgets-the-edit)
 - [The mug that turned blue](#the-mug-that-turned-blue)
 - [A second pass makes it worse](#a-second-pass-makes-it-worse)
@@ -69,7 +69,7 @@ A red fox curled up in fresh snow at dawn, soft golden backlight, shallow depth 
 
 ---
 
-## Cooked edits at 1024×1024
+## Cooked edits
 
 | 1024×1024 | 2048×2048 |
 | :---: | :---: |
@@ -78,11 +78,11 @@ A red fox curled up in fresh snow at dawn, soft golden backlight, shallow depth 
 
 **What went wrong:** the edits were made - the mug turned red, the fisherman got the mug - but at 1024×1024 the whole picture came out "cooked": harsh contrast, crunchy sharpening, saturated colors, the fisherman's face covered in hard lines.
 
-**Why:** the model's behavior at that size. ComfyUI, with the same file, prompt, steps, CFG and seed, cooks the 1024×1024 edit too and makes a clean one at 2048×2048. Upstream edits at about 4 megapixels.
+**Why:** not the size, as this page used to say, but the **seed**. The mug and the fisherman had been made with seed 42 at 1024×1024, and these edits used seed 42 at 1024×1024 again: each one started from the very noise its picture had grown from, and the model exaggerated the match. At 2048×2048 the noise is another, so those came out clean. ComfyUI, with the same seed, cooked the edit too.
 
-**What did not help** at 1024×1024: references at 1 MP, CFG 2.5, CFG 1, CFG normalization `global` and `channel`, and a plain img2img pass over the result.
+**What did not help:** references at 1 MP, CFG 2.5, CFG 1, CFG normalization `global` and `channel`, and a plain img2img pass over the result. All of them kept the seed.
 
-**How to avoid it:** output edits at about 4 MP (2048×2048). See [Editing and References](https://github.com/eduardoabreu81/sensenova-forge-neo/wiki/Editing-and-References).
+**How to avoid it:** update to version 0.3.0, which shuffles the starting noise of every edit: any seed works. See [Why some edits came out burned](https://github.com/eduardoabreu81/sensenova-forge-neo/wiki/Editing-and-References#why-some-edits-came-out-burned).
 
 | Model | Steps | CFG | Seed | Denoising |
 | --- | ---: | ---: | ---: | ---: |
@@ -135,7 +135,7 @@ Put the mug from Image-2 in the hands of the fisherman in Image-1
 
 **Why:** likely because img2img at 0.35 keeps most of the picture it starts from, over-contrast included.
 
-**How to avoid it:** make the edit at 2048×2048 instead of repairing a 1024×1024 one.
+**How to avoid it:** make the edit again instead of repairing it; since version 0.3.0 it comes out clean.
 
 <details>
 <summary>Prompt</summary>

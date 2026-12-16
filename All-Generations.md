@@ -163,6 +163,8 @@ A wooden shop sign that reads OPEN DAILY 9-5 in clean black letters on white pai
 
 A40 (48 GB) · One reference: the mug above, as the img2img picture · Shown on [Editing and References](https://github.com/eduardoabreu81/sensenova-forge-neo/wiki/Editing-and-References), [Bloopers](https://github.com/eduardoabreu81/sensenova-forge-neo/wiki/Bloopers)
 
+The over-contrasted ones used the seed and size that had made their picture; version 0.3.0 fixed that ([why](https://github.com/eduardoabreu81/sensenova-forge-neo/wiki/Editing-and-References#why-some-edits-came-out-burned)).
+
 |   |   |   |
 | :---: | :---: | :---: |
 | [![edit-mug-1024](https://raw.githubusercontent.com/wiki/eduardoabreu81/sensenova-forge-neo/media/edit-mug-1024.jpg)](https://raw.githubusercontent.com/wiki/eduardoabreu81/sensenova-forge-neo/media/edit-mug-1024.jpg)<br><sub>int8, output 1024²<br>50 steps, CFG 4, denoise 1, 1 ref.<br>1024×1024, 68 s, 21.0 GiB<br><i>over-contrasted</i></sub> | [![edit-mug-1024-ref-1mp](https://raw.githubusercontent.com/wiki/eduardoabreu81/sensenova-forge-neo/media/edit-mug-1024-ref-1mp.jpg)](https://raw.githubusercontent.com/wiki/eduardoabreu81/sensenova-forge-neo/media/edit-mug-1024-ref-1mp.jpg)<br><sub>int8, output 1024², reference at 1 MP<br>50 steps, CFG 4, denoise 1, 1 ref.<br>1024×1024, 36 s, 18.2 GiB<br><i>over-contrasted</i></sub> | [![edit-mug-1024-cfg-norm-global](https://raw.githubusercontent.com/wiki/eduardoabreu81/sensenova-forge-neo/media/edit-mug-1024-cfg-norm-global.jpg)](https://raw.githubusercontent.com/wiki/eduardoabreu81/sensenova-forge-neo/media/edit-mug-1024-cfg-norm-global.jpg)<br><sub>int8, output 1024², cfg_norm global<br>50 steps, CFG 4, denoise 1, 1 ref.<br>1024×1024, 67 s, 21.0 GiB<br><i>over-contrasted</i></sub> |
@@ -182,6 +184,8 @@ Make the mug glossy red and add a thin wisp of steam rising from it, keep everyt
 ### Edit: the mug in the fisherman's hands
 
 A40 (48 GB) · Two references: the fisherman (img2img picture, Image-1) and the mug (ImageStitch, Image-2) · Shown on [Editing and References](https://github.com/eduardoabreu81/sensenova-forge-neo/wiki/Editing-and-References), [Bloopers](https://github.com/eduardoabreu81/sensenova-forge-neo/wiki/Bloopers)
+
+The over-contrasted ones used the seed and size that had made their picture; version 0.3.0 fixed that ([why](https://github.com/eduardoabreu81/sensenova-forge-neo/wiki/Editing-and-References#why-some-edits-came-out-burned)).
 
 |   |   |   |
 | :---: | :---: | :---: |

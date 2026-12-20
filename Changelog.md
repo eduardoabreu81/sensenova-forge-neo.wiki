@@ -2,6 +2,10 @@
 
 See also the [releases](https://github.com/eduardoabreu81/sensenova-forge-neo/releases).
 
+## v0.3.1 - Off reForge's Verified List
+
+- **Off reForge's list of verified scripts** - the extension no longer adds itself to it, so reForge decides which scripts it has verified. reForge's notice about scripts not verified with a model family may name this extension again
+
 ## v0.3.0 - reForge, And Edits With Any Seed
 
 - **Runs on reForge** - on [reForge](https://github.com/Panchovix/stable-diffusion-webui-reForge) (Panchovix, Gradio 6) the extension adds what its own SenseNova lacks: editing with up to three reference pictures, think mode, the SenseNova schedule type, CFG normalization and upstream's steps and CFG. Self-correction works on Forge Neo only
